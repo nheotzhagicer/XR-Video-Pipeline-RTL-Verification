@@ -1,0 +1,29 @@
+﻿# Simulation executables
+*.vvp
+*.vcd
+*.fst
+*.vpd
+*.out
+*.exe
+
+# Generated simulation files
+sim/xr_cdc
+sim/xr_sim
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Editor files
+.vscode/
+*.swp
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Icarus Verilog simulation executables
+**/sim/xr_sim
+**/sim/xr_cdc
+
+**/sim/xr_stress

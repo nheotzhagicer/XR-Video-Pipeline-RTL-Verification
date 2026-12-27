@@ -1,0 +1,75 @@
+1. Recommended SystemVerilog file header
+
+Add this to the beginning of each .sv file:
+
+// ============================================================
+// Company: Nheohagic LLC
+// Project: XR Stereo Video Pipeline RTL Verification
+// Maintainer: Nheohagic LLC
+// Year: 2026
+//
+// Description:
+// Stereoscopic RGB888 video-processing pipeline featuring
+// asynchronous clock-domain crossing, FIFO buffering,
+// frame synchronization, and raster display timing.
+//
+// Development Notes:
+// Developed with assistance from Microsoft Copilot.
+// Reviewed and tested using Icarus Verilog and Surfer.
+//
+// Purpose:
+// Engineering portfolio and RTL verification demonstration.
+//
+// License: See LICENSE file.
+// ============================================================
+
+2. README attribution
+
+Add this section to your README.md:
+
+## Development and Attribution
+
+**Organization:** Nheohagic LLC
+
+**Project:** XR Stereo Video Pipeline RTL Verification
+
+**Development:** Nheohagic LLC, with AI assistance from
+Microsoft Copilot.
+
+This project demonstrates SystemVerilog RTL design,
+asynchronous clock-domain crossing, stereoscopic video
+processing, and digital hardware verification.
+
+The project was developed for engineering portfolio,
+research, and educational purposes.
+
+The implementation has been tested using Icarus Verilog
+and analyzed using Surfer.
+
+This project is a simulation-based engineering demonstration
+and has not been qualified for production hardware.
+
+
+3. GitHub repository description
+
+Repository: XR-Video-Pipeline-RTL-Verification
+
+Organization: Nheohagic LLC
+
+Description:
+
+SystemVerilog RTL design and verification of a stereoscopic RGB888 video pipeline featuring asynchronous FIFOs, 
+Gray-coded clock-domain crossing, frame synchronization, and configurable raster display timing.
+
+4. Copyright notice
+
+If Nheohagic LLC has established ownership of the relevant copyrightable contributions, you can use:
+
+// Copyright (c) 2026 Nheohagic LLC
+// All rights reserved.
+
+Otherwise, use the company and maintainer attribution without making a definitive copyright claim.
+
+My recommendation: Use the professional company header and README attribution now. Choose a license after reviewing the ownership and licensing considerations we discussed.
+
+This will present Nheohagic LLC professionally while keeping your project's AI-assisted development transparent.

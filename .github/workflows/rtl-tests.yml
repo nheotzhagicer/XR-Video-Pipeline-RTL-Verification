@@ -1,0 +1,32 @@
+﻿name: RTL Verification
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Icarus Verilog
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+
+      - name: Compile CDC display test
+        run: |
+          mkdir -p v4_async_cdc_displaytiming/sim
+          iverilog -g2012 \
+            -s tb_xr_cdc_display \
+            -o v4_async_cdc_displaytiming/sim/xr_cdc \
+            v4_async_cdc_displaytiming/rtl/async_fifo.sv \
+            v4_async_cdc_displaytiming/rtl/xr_cdc_display.sv \
+            v4_async_cdc_displaytiming/tb/tb_xr_cdc_display.sv
+
+      - name: Run simulation
+        run: |
+          vvp v4_async_cdc_displaytiming/sim/xr_cdc
