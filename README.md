@@ -1,7 +1,24 @@
 @'
-# XR Stereo Video Pipeline: RTL Design and Verification
+# XR Video Pipeline RTL Verification
 
-[![RTL Verification](https://github.com/nheotzhagicer/XR-Video-Pipeline-RTL-Verification/actions/workflows/rtl-tests.yml/badge.svg)](https://github.com/nheotzhagicer/XR-Video-Pipeline-RTL-Verification/actions/workflows/rtl-tests.yml)
+[![RTL Verification](https://github.com/nheotzhagicer/XR-Video-Pipeline-RTL-Verification/actions/workflows/rtl-tests.yml/badge.svg?branch=main)](https://github.com/nheotzhagicer/XR-Video-Pipeline-RTL-Verification/actions/workflows/rtl-tests.yml)
+
+**Developed by Nheohagic LLC**
+
+SystemVerilog RTL design and verification of a stereoscopic
+video-processing pipeline for extended reality (XR) applications.
+
+### Verification Features
+
+- RGB888 stereoscopic video processing
+- Left/right stereo synchronization
+- Ping-pong frame buffering
+- Asynchronous FIFO clock-domain crossing
+- Gray-code pointer synchronization
+- FIFO stress testing
+- Output backpressure verification
+- Physical raster and display timing
+- Automated RTL verification using GitHub Actions
 
 **Organization:** Nheohagic LLC  
 **Website:** https://www.nheo.pro  
