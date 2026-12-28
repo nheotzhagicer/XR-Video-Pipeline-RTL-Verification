@@ -81,3 +81,37 @@ jobs:
             sim/*.vcd
             ${{ matrix.design }}/sim/*.vcd
           if-no-files-found: ignore
+   fifo_stress:
+    name: Advanced FIFO Stress Verification
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Install Icarus Verilog
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+
+      - name: Compile FIFO stress test
+        run: |
+          mkdir -p sim
+          iverilog -g2012 \
+            -s tb_fifo_stress \
+            -o sim/fifo_stress \
+            v4_async_cdc_displaytiming/rtl/async_fifo.sv \
+            verification/tb_fifo_stress.sv
+
+      - name: Run FIFO stress simulation
+        run: |
+          mkdir -p sim
+          vvp sim/fifo_stress
+
+      - name: Upload FIFO waveform
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fifo-stress-waveform
+          path: sim/fifo_stress.vcd
+          if-no-files-found: ignore
