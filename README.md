@@ -61,3 +61,33 @@ From the project root in Windows PowerShell:
 
 ```powershell
 .\github\run_tests.ps1
+
+## Automated RTL Verification
+
+This project includes a nine-job GitHub Actions regression
+suite covering multiple generations of the XR stereo
+video-processing pipeline.
+
+Verification includes:
+
+- RGB888 pixel processing
+- Stereo synchronization
+- Frame buffering
+- Asynchronous clock-domain crossing
+- Gray-code pointer checking
+- FIFO boundary conditions
+- Randomized FIFO stress testing
+- Reset recovery
+- Raster display timing
+
+### Verification Documentation
+
+- [Verification Plan](docs/verification_plan.md)
+- [Verification Results](docs/verification_results.md)
+
+### Continuous Integration
+
+RTL simulations are automatically compiled and executed
+using Icarus Verilog through GitHub Actions.
+
+The latest workflow status is displayed in the badge above.
