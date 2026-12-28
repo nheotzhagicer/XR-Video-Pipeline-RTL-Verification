@@ -110,34 +110,25 @@ using Icarus Verilog through GitHub Actions.
 The latest workflow status is displayed in the badge above.
 
 
-
 ## RTL Verification Waveforms
 
-### RGB888 Stereo Synchronization
+### 1. RGB888 Stereo Synchronization
+<img src="docs/waveforms/01_stereo_rgb888.png" width="900" alt="RGB888 Stereo Synchronization">
 
-![RGB888 Stereo Synchronization](docs/waveforms/01_stereo_rgb888.png)
+### 2. Ping-Pong Frame Buffering
+<img src="docs/waveforms/02_pingpong_buffer.png" width="900" alt="Ping-Pong Frame Buffering">
 
-### Ping-Pong Frame Buffering
+### 3. Asynchronous FIFO CDC
+<img src="docs/waveforms/03a_fifo_cdc.png" width="900" alt="Asynchronous FIFO CDC">
 
-![Ping-Pong Frame Buffering](docs/waveforms/02_pingpong_buffer.png)
+### 4. FIFO Stress Testing
+<img src="docs/waveforms/03b_fifo_stress.png" width="900" alt="FIFO Stress Testing">
 
-### Asynchronous FIFO CDC
+### 5. Physical Display Timing
+<img src="docs/waveforms/04a_display_timing.png" width="900" alt="Physical Display Timing">
 
-![Asynchronous FIFO CDC](docs/waveforms/03a_fifo_cdc.png)
+### 6. Stereo CDC Integration
+<img src="docs/waveforms/04b_stereo_cdc_integration.png" width="900" alt="Stereo CDC Integration">
 
-### FIFO Stress Testing
-
-![FIFO Stress Testing](docs/waveforms/03b_fifo_stress.png)
-
-### Physical Display Timing
-
-![Physical Display Timing](docs/waveforms/04a_display_timing.png)
-
-### Stereo CDC Integration
-
-![Stereo CDC Integration](docs/waveforms/04b_stereo_cdc_integration.png)
-
-### Horizontal Raster Timing
-
-![Horizontal Raster Timing](docs/waveforms/04c_horizontal_timing.png)
-
+### 7. Horizontal Raster Timing
+<img src="docs/waveforms/04c_horizontal_timing.png" width="900" alt="Horizontal Raster Timing">
