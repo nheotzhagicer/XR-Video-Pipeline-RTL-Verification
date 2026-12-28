@@ -110,6 +110,7 @@ using Icarus Verilog through GitHub Actions.
 The latest workflow status is displayed in the badge above.
 
 
+
 ## RTL Verification Waveforms
 
 ### RGB888 Stereo Synchronization
