@@ -1,6 +1,8 @@
 @'
 # XR Stereo Video Pipeline: RTL Design and Verification
 
+[![RTL Verification](https://github.com/nheotzhagicer/XR-Video-Pipeline-RTL-Verification/actions/workflows/rtl-tests.yml/badge.svg)](https://github.com/nheotzhagicer/XR-Video-Pipeline-RTL-Verification/actions/workflows/rtl-tests.yml)
+
 **Organization:** Nheohagic LLC  
 **Website:** https://www.nheo.pro  
 **Project Type:** FPGA/RTL Engineering Portfolio
