@@ -28,6 +28,6 @@ jobs:
             v4_async_cdc_displaytiming/tb/tb_xr_cdc_display.sv
 
       - name: Run simulation
-  	run: |
-    		mkdir -p sim
-    		vvp v4_async_cdc_displaytiming/sim/xr_cdc
+        run: |
+          mkdir -p sim
+          vvp v4_async_cdc_displaytiming/sim/xr_cdc
