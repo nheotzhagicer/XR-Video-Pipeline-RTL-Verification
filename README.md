@@ -121,7 +121,7 @@ and captured using Surfer.
 
 ### 1. RGB888 Stereo Synchronization
 
-![RGB888 Stereo Synchronization](./docs/waveforms/01_stereo_rgb888.png)
+![RGB888 Stereo Synchronization](docs/waveforms/01_stereo_rgb888.png)
 
 ### 2. Ping-Pong Frame Buffering
 
