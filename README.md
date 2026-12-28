@@ -78,6 +78,7 @@ From the project root in Windows PowerShell:
 
 ```powershell
 .\github\run_tests.ps1
+```
 
 ## Automated RTL Verification
 
