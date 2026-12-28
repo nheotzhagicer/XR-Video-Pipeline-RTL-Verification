@@ -8,6 +8,44 @@ jobs:
   simulate:
     runs-on: ubuntu-latest
 
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - design: 8bit_basic_pipeline
+            testbench: tb_xr_video_pipeline
+            tb_file: tb_xr_video_pipeline.sv
+
+          - design: 24bit_pipeline
+            testbench: tb_xr_video_pipeline
+            tb_file: tb_xr_video_pipeline.sv
+
+          - design: dualbuff_synchcontroller
+            testbench: tb_xr_video_pipeline
+            tb_file: tb_xr_video_pipeline.sv
+
+          - design: synchronized_rgb888
+            testbench: tb_xr_video_pipeline
+            tb_file: tb_xr_video_pipeline.sv
+
+          - design: v2_pingpongbuff_pipeline
+            testbench: tb_xr_video_pipeline
+            tb_file: tb_xr_video_pipeline.sv
+
+          - design: v3_stresstest
+            testbench: tb_xr_video_pipeline
+            tb_file: tb_xr_video_pipeline.sv
+
+          - design: v3_stresstest
+            testbench: tb_xr_stress
+            tb_file: tb_xr_stress.sv
+
+          - design: v4_async_cdc_displaytiming
+            testbench: tb_xr_cdc_display
+            tb_file: tb_xr_cdc_display.sv
+
+    name: ${{ matrix.design }} - ${{ matrix.testbench }}
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
@@ -17,17 +55,29 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y iverilog
 
-      - name: Compile CDC display test
-        run: |
-          mkdir -p v4_async_cdc_displaytiming/sim
-          iverilog -g2012 \
-            -s tb_xr_cdc_display \
-            -o v4_async_cdc_displaytiming/sim/xr_cdc \
-            v4_async_cdc_displaytiming/rtl/async_fifo.sv \
-            v4_async_cdc_displaytiming/rtl/xr_cdc_display.sv \
-            v4_async_cdc_displaytiming/tb/tb_xr_cdc_display.sv
-
-      - name: Run simulation
+      - name: Compile RTL
+        shell: bash
         run: |
           mkdir -p sim
-          vvp v4_async_cdc_displaytiming/sim/xr_cdc
+          mkdir -p "${{ matrix.design }}/sim"
+
+          iverilog -g2012 \
+            -s "${{ matrix.testbench }}" \
+            -o "${{ matrix.design }}/sim/test_sim" \
+            "${{ matrix.design }}"/rtl/*.sv \
+            "${{ matrix.design }}/tb/${{ matrix.tb_file }}"
+
+      - name: Run simulation
+        shell: bash
+        run: |
+          vvp "${{ matrix.design }}/sim/test_sim"
+
+      - name: Upload waveforms
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: waveforms-${{ matrix.design }}-${{ matrix.testbench }}
+          path: |
+            sim/*.vcd
+            ${{ matrix.design }}/sim/*.vcd
+          if-no-files-found: ignore
