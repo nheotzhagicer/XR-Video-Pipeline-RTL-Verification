@@ -1,14 +1,8 @@
-\# RTL Verification Results
+\# XR Stereo Video Pipeline: Verification Results
 
 
 
-\## Project
-
-XR Stereo Video Pipeline RTL Verification
-
-
-
-Organization: Nheohagic LLC
+\*\*Organization:\*\* Nheohagic LLC
 
 
 
@@ -16,17 +10,19 @@ Organization: Nheohagic LLC
 
 
 
-\- Language: SystemVerilog
+\- SystemVerilog
 
-\- Simulator: Icarus Verilog
+\- Icarus Verilog
 
-\- Waveform Viewer: Surfer
+\- Surfer waveform viewer
 
-\- CI Platform: GitHub Actions
+\- GitHub Actions
+
+\- Windows PowerShell
 
 
 
-\## Regression Results
+\## Automated Regression Results
 
 
 
@@ -34,47 +30,91 @@ Organization: Nheohagic LLC
 
 |---|---|
 
-| Basic 8-bit Pipeline | PASS |
+| Basic 8-bit pipeline | PASS |
 
-| RGB888 Pipeline | PASS |
+| 24-bit RGB888 pipeline | PASS |
 
-| Dual-Buffer Synchronization | PASS |
+| Dual-buffer synchronization | PASS |
 
 | Synchronized RGB888 | PASS |
 
-| Ping-Pong Buffer | PASS |
+| v2 ping-pong buffer | PASS |
 
-| v3 Pipeline | PASS |
+| v3 pipeline | PASS |
 
-| v3 Stress Test | PASS |
+| v3 stress test | PASS |
 
-| v4 Asynchronous CDC | PASS |
+| v4 asynchronous CDC/display | PASS |
 
-
-
-\## Summary
+| Advanced FIFO stress verification | PASS |
 
 
 
-Eight automated simulation jobs completed successfully
-
-using GitHub Actions.
+\*\*Total: 9 passing simulation jobs\*\*
 
 
 
-The regression suite covers multiple generations of the
-
-stereoscopic video-processing pipeline.
+\## Advanced FIFO Verification
 
 
 
-\## Limitations
+The advanced FIFO testbench includes:
 
 
 
-Results demonstrate successful execution of the current
+\- Independent asynchronous clocks
 
-simulation testbenches. They do not establish complete
+\- Randomized read/write requests
 
-functional coverage, formal verification, or hardware validation.
+\- FIFO full/empty boundary testing
+
+\- Blocked read/write monitoring
+
+\- Gray-code pointer transition checks
+
+\- Reset recovery scenarios
+
+\- Scoreboard-based data comparison
+
+
+
+\## Verification Outcome
+
+
+
+The current regression suite completed successfully
+
+in GitHub Actions.
+
+
+
+The results demonstrate successful execution of the
+
+implemented simulation tests.
+
+
+
+They do not establish exhaustive functional correctness
+
+or physical hardware validation.
+
+
+
+\## Evidence
+
+
+
+GitHub Actions workflow:
+
+
+
+\[RTL Verification](../.github/workflows/rtl-tests.yml)
+
+
+
+Waveform files are available as artifacts from
+
+successful workflow runs when generated and uploaded.
+
+
 
