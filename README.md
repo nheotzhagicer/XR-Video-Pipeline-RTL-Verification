@@ -114,51 +114,35 @@ The latest workflow status is displayed in the badge above.
 The following waveforms were captured using Surfer from
 SystemVerilog simulations executed with Icarus Verilog.
 
-### 1. RGB888 Stereo Synchronization
+## RTL Verification Waveforms
 
-Demonstrates synchronized left/right RGB888 pixel processing,
-coordinate alignment, and pipeline latency.
+The following waveforms were generated using Icarus Verilog
+and captured using Surfer.
+
+### 1. RGB888 Stereo Synchronization
 
 ![RGB888 Stereo Synchronization](docs/waveforms/01_stereo_rgb888.png)
 
 ### 2. Ping-Pong Frame Buffering
 
-Demonstrates alternating stereo frame buffers, frame IDs,
-buffer control, and output handshaking.
-
 ![Ping-Pong Buffer Verification](docs/waveforms/02_pingpong_buffer.png)
 
 ### 3. Asynchronous FIFO Clock-Domain Crossing
-
-Demonstrates independent clock domains, Gray-code pointer
-synchronization, and two-stage CDC synchronization.
 
 ![FIFO CDC Verification](docs/waveforms/03a_fifo_cdc.png)
 
 ### 4. FIFO Stress Testing
 
-Demonstrates FIFO read/write activity, full/empty flow control,
-and stress-test verification counters.
-
 ![FIFO Stress Testing](docs/waveforms/03b_fifo_stress.png)
 
 ### 5. Physical Display Timing
-
-Demonstrates horizontal/vertical raster timing, HSYNC, VSYNC,
-and active video intervals.
 
 ![Physical Display Timing](docs/waveforms/04a_display_timing.png)
 
 ### 6. Stereo CDC Integration
 
-Demonstrates independent stereo input clocks, asynchronous
-FIFO buffering, stereo alignment, and display output control.
-
 ![Stereo CDC Integration](docs/waveforms/04b_stereo_cdc_integration.png)
 
-### 7. Horizontal Raster Timing Detail
+### 7. Horizontal Raster Timing
 
-Demonstrates horizontal pixel counting, HSYNC transitions,
-and active display timing.
-
-![Horizontal Timing Detail](docs/waveforms/04c_horizontal_timing.png)
+![Horizontal Raster Timing](docs/waveforms/04c_horizontal_timing.png)
