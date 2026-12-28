@@ -1,4 +1,4 @@
-@'
+﻿@'
 # XR Video Pipeline RTL Verification
 
 [![RTL Verification](https://github.com/nheotzhagicer/XR-Video-Pipeline-RTL-Verification/actions/workflows/rtl-tests.yml/badge.svg?branch=main)](https://github.com/nheotzhagicer/XR-Video-Pipeline-RTL-Verification/actions/workflows/rtl-tests.yml)
@@ -109,65 +109,34 @@ using Icarus Verilog through GitHub Actions.
 
 The latest workflow status is displayed in the badge above.
 
-## RTL Verification Waveforms
-
-The following waveforms were captured using Surfer from
-SystemVerilog simulations executed with Icarus Verilog.
-
-## RTL Verification Waveforms
-
-The following waveforms were generated using Icarus Verilog
-and captured using Surfer.
-
-### 1. RGB888 Stereo Synchronization
-
-![RGB888 Stereo Synchronization](docs/waveforms/01_stereo_rgb888.png)
-
-### 2. Ping-Pong Frame Buffering
-
-![Ping-Pong Frame Buffering](docs/waveforms/02_pingpong_buffer.png)
-
-### 3. Asynchronous FIFO Clock-Domain Crossing
-
-![Asynchronous FIFO CDC](docs/waveforms/03a_fifo_cdc.png)
-
-### 4. FIFO Stress Testing
-
-![FIFO Stress Testing](docs/waveforms/03b_fifo_stress.png)
-
-### 5. Physical Display Timing
-
-![Physical Display Timing](docs/waveforms/04a_display_timing.png)
-
-### 6. Stereo CDC Integration
-
-![Stereo CDC Integration](docs/waveforms/04b_stereo_cdc_integration.png)
-
-### 7. Horizontal Raster Timing
-
-![Horizontal Raster Timing](docs/waveforms/04c_horizontal_timing.png)
-
 
 ## RTL Verification Waveforms
 
 ### RGB888 Stereo Synchronization
+
 ![RGB888 Stereo Synchronization](docs/waveforms/01_stereo_rgb888.png)
 
 ### Ping-Pong Frame Buffering
+
 ![Ping-Pong Frame Buffering](docs/waveforms/02_pingpong_buffer.png)
 
 ### Asynchronous FIFO CDC
+
 ![Asynchronous FIFO CDC](docs/waveforms/03a_fifo_cdc.png)
 
 ### FIFO Stress Testing
+
 ![FIFO Stress Testing](docs/waveforms/03b_fifo_stress.png)
 
 ### Physical Display Timing
+
 ![Physical Display Timing](docs/waveforms/04a_display_timing.png)
 
 ### Stereo CDC Integration
+
 ![Stereo CDC Integration](docs/waveforms/04b_stereo_cdc_integration.png)
 
 ### Horizontal Raster Timing
+
 ![Horizontal Raster Timing](docs/waveforms/04c_horizontal_timing.png)
 
