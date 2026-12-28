@@ -121,28 +121,28 @@ and captured using Surfer.
 
 ### 1. RGB888 Stereo Synchronization
 
-![RGB888 Stereo Synchronization](docs/waveforms/01_stereo_rgb888.png)
+![RGB888 Stereo Synchronization](./docs/waveforms/01_stereo_rgb888.png)
 
 ### 2. Ping-Pong Frame Buffering
 
-![Ping-Pong Buffer Verification](docs/waveforms/02_pingpong_buffer.png)
+![Ping-Pong Buffer Verification](./docs/waveforms/02_pingpong_buffer.png)
 
 ### 3. Asynchronous FIFO Clock-Domain Crossing
 
-![FIFO CDC Verification](docs/waveforms/03a_fifo_cdc.png)
+![FIFO CDC Verification](./docs/waveforms/03a_fifo_cdc.png)
 
 ### 4. FIFO Stress Testing
 
-![FIFO Stress Testing](docs/waveforms/03b_fifo_stress.png)
+![FIFO Stress Testing](./docs/waveforms/03b_fifo_stress.png)
 
 ### 5. Physical Display Timing
 
-![Physical Display Timing](docs/waveforms/04a_display_timing.png)
+![Physical Display Timing](./docs/waveforms/04a_display_timing.png)
 
 ### 6. Stereo CDC Integration
 
-![Stereo CDC Integration](docs/waveforms/04b_stereo_cdc_integration.png)
+![Stereo CDC Integration](./docs/waveforms/04b_stereo_cdc_integration.png)
 
 ### 7. Horizontal Raster Timing
 
-![Horizontal Raster Timing](docs/waveforms/04c_horizontal_timing.png)
+![Horizontal Raster Timing](./docs/waveforms/04c_horizontal_timing.png)
