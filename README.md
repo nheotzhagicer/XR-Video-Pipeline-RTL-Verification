@@ -147,3 +147,27 @@ and captured using Surfer.
 
 ![Horizontal Raster Timing](docs/waveforms/04c_horizontal_timing.png)
 
+
+## RTL Verification Waveforms
+
+### RGB888 Stereo Synchronization
+![RGB888 Stereo Synchronization](docs/waveforms/01_stereo_rgb888.png)
+
+### Ping-Pong Frame Buffering
+![Ping-Pong Frame Buffering](docs/waveforms/02_pingpong_buffer.png)
+
+### Asynchronous FIFO CDC
+![Asynchronous FIFO CDC](docs/waveforms/03a_fifo_cdc.png)
+
+### FIFO Stress Testing
+![FIFO Stress Testing](docs/waveforms/03b_fifo_stress.png)
+
+### Physical Display Timing
+![Physical Display Timing](docs/waveforms/04a_display_timing.png)
+
+### Stereo CDC Integration
+![Stereo CDC Integration](docs/waveforms/04b_stereo_cdc_integration.png)
+
+### Horizontal Raster Timing
+![Horizontal Raster Timing](docs/waveforms/04c_horizontal_timing.png)
+
