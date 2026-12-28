@@ -81,7 +81,7 @@ jobs:
             sim/*.vcd
             ${{ matrix.design }}/sim/*.vcd
           if-no-files-found: ignore
-   fifo_stress:
+  fifo_stress:
     name: Advanced FIFO Stress Verification
     runs-on: ubuntu-latest
 
