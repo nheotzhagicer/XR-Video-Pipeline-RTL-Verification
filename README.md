@@ -1,7 +1,6 @@
-﻿@'
-# XR Video Pipeline RTL Verification
+﻿# XR Video Pipeline RTL Verification
 
-[![RTL Verification](https://github.com/nheotzhagicer/XR-Video-Pipeline-RTL-Verification/actions/workflows/rtl-tests.yml/badge.svg?branch=main)](https://github.com/nheotzhagicer/XR-Video-Pipeline-RTL-Verification/actions/workflows/rtl-tests.yml)
+[![RTL Tests](https://github.com/nheotzhagicer/XR-Video-Pipeline-RTL-Verification/actions/workflows/rtl-tests.yml/badge.svg?branch=main)](https://github.com/nheotzhagicer/XR-Video-Pipeline-RTL-Verification/actions/workflows/rtl-tests.yml)
 
 **Developed by Nheohagic LLC**
 
