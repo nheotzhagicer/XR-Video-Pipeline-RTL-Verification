@@ -44,6 +44,14 @@ jobs:
             testbench: tb_xr_cdc_display
             tb_file: tb_xr_cdc_display.sv
 
+          - design: v2_pingpongbuff_pipeline
+            testbench: tb_xr_buffer_ownership
+            tb_file: tb_xr_buffer_ownership.sv
+
+          - design: v4_async_cdc_displaytiming
+            testbench: tb_xr_underflow
+            tb_file: tb_xr_underflow.sv
+
     name: ${{ matrix.design }} - ${{ matrix.testbench }}
 
     steps:
