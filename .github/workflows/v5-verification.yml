@@ -1,0 +1,29 @@
+name: XR V5 Advanced Verification
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  v5-regression:
+    name: V5 RTL Regression
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Icarus Verilog
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+
+      - name: Run V5 regression
+        shell: pwsh
+        run: |
+          ./v5_advanced_verification/run_v5_regression.ps1
