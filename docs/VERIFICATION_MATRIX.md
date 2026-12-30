@@ -1,22 +1,22 @@
-\# XR Stereo Video Pipeline RTL Verification Matrix
+# XR Stereo Video Pipeline RTL Verification Matrix
 
 
 
-\*\*Organization:\*\* Nheohagic LLC  
+**Organization:** Nheohagic LLC  
 
-\*\*Project:\*\* XR Video Pipeline RTL Verification  
+**Project:** XR Video Pipeline RTL Verification  
 
-\*\*Language:\*\* SystemVerilog  
+**Language:** SystemVerilog  
 
-\*\*Simulator:\*\* Icarus Verilog  
+**Simulator:** Icarus Verilog  
 
-\*\*Waveform Viewer:\*\* Surfer  
+**Waveform Viewer:** Surfer  
 
-\*\*CI:\*\* GitHub Actions
+**CI:** GitHub Actions
 
 
 
-\## 1. Verification Overview
+## 1. Verification Overview
 
 
 
@@ -30,29 +30,29 @@ Verification focuses on:
 
 
 
-\- RGB888 pixel processing
+- RGB888 pixel processing
 
-\- Left/right stereo synchronization
+- Left/right stereo synchronization
 
-\- Frame buffering
+- Frame buffering
 
-\- Backpressure handling
+- Backpressure handling
 
-\- Asynchronous clock-domain crossing
+- Asynchronous clock-domain crossing
 
-\- Gray-code pointer synchronization
+- Gray-code pointer synchronization
 
-\- FIFO boundary conditions
+- FIFO boundary conditions
 
-\- Randomized FIFO stress testing
+- Randomized FIFO stress testing
 
-\- Reset recovery
+- Reset recovery
 
-\- Physical raster/display timing
+- Physical raster/display timing
 
 
 
-\## 2. Verification Matrix
+## 2. Verification Matrix
 
 
 
@@ -94,7 +94,7 @@ Verification focuses on:
 
 
 
-\## 3. Testbench and Evidence Mapping
+## 3. Testbench and Evidence Mapping
 
 
 
@@ -112,11 +112,11 @@ Verification focuses on:
 
 
 
-\## 4. Verification Methodology
+## 4. Verification Methodology
 
 
 
-\### Directed Testing
+### Directed Testing
 
 
 
@@ -124,19 +124,19 @@ Directed stimulus exercises defined conditions including:
 
 
 
-\- Stereo frame alignment
+- Stereo frame alignment
 
-\- Pixel coordinate progression
+- Pixel coordinate progression
 
-\- Frame-buffer transitions
+- Frame-buffer transitions
 
-\- Output backpressure
+- Output backpressure
 
-\- Raster synchronization
+- Raster synchronization
 
 
 
-\### Stress Testing
+### Stress Testing
 
 
 
@@ -146,19 +146,19 @@ and monitors:
 
 
 
-\- Full and empty conditions
+- Full and empty conditions
 
-\- Blocked operations
+- Blocked operations
 
-\- Pointer progression
+- Pointer progression
 
-\- Data integrity
+- Data integrity
 
-\- Reset behavior
+- Reset behavior
 
 
 
-\### Clock-Domain Crossing
+### Clock-Domain Crossing
 
 
 
@@ -166,13 +166,13 @@ Asynchronous FIFO verification examines:
 
 
 
-\- Independent read and write clocks
+- Independent read and write clocks
 
-\- Gray-code pointer progression
+- Gray-code pointer progression
 
-\- Two-stage pointer synchronization
+- Two-stage pointer synchronization
 
-\- FIFO full/empty signaling
+- FIFO full/empty signaling
 
 
 
@@ -184,7 +184,7 @@ analysis, or hardware timing verification.
 
 
 
-\## 5. Verification Results
+## 5. Verification Results
 
 
 
@@ -218,7 +218,7 @@ directed tests, assertions, or coverage analysis.
 
 
 
-\## 6. Verification Evidence
+## 6. Verification Evidence
 
 
 
@@ -240,31 +240,31 @@ corresponding testbench checks and GitHub Actions logs.
 
 
 
-\## 7. Future Verification Enhancements
+## 7. Future Verification Enhancements
 
 
 
-\- SystemVerilog assertions
+- SystemVerilog assertions
 
-\- Functional coverage tracking
+- Functional coverage tracking
 
-\- Expanded randomized testing
+- Expanded randomized testing
 
-\- Parameterized resolution testing
+- Parameterized resolution testing
 
-\- Additional frame-boundary corner cases
+- Additional frame-boundary corner cases
 
-\- Automated waveform regression checks
+- Automated waveform regression checks
 
-\- FPGA implementation and hardware validation
-
-
-
-\---
+- FPGA implementation and hardware validation
 
 
 
-\*\*Nheohagic LLC\*\*  
+---
+
+
+
+**Nheohagic LLC**  
 
 XR Stereo Video Pipeline RTL Verification Portfolio
 
