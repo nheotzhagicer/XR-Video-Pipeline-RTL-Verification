@@ -57,61 +57,33 @@ Verification focuses on:
 
 
 | ID | Feature | Verification Objective | Expected Behavior | Evidence |
-
 |---|---|---|---|---|
-
 | V01 | RGB888 Processing | Verify 24-bit stereo pixel processing | Correct RGB888 output values | \[Waveform](waveforms/01_stereo_rgb888.png) |
-
 | V02 | Stereo Synchronization | Verify left/right pixel alignment | Matching coordinates and valid output | \[Waveform](waveforms/01_stereo_rgb888.png) |
-
 | V03 | Pipeline Latency | Verify registered pixel propagation | Output corresponds to earlier input pixels | \[Waveform](waveforms/01_stereo_rgb888.png) |
-
 | V04 | Ping-Pong Buffering | Verify alternating frame-buffer operation | Frames stored and played in the intended order | \[Waveform](waveforms/02_pingpong_buffer.png) |
-
 | V05 | Frame Identification | Verify stereo frame IDs | Output frame ID matches the synchronized frame | \[Waveform](waveforms/02_pingpong_buffer.png) |
-
 | V06 | Backpressure | Verify output stalls | Output payload remains stable during stalls | \[Waveform](waveforms/02_pingpong_buffer.png) |
-
 | V07 | Asynchronous FIFO | Verify independent clock domains | Correct write/read operation across clock domains | \[Waveform](waveforms/03a_fifo_cdc.png) |
-
 | V08 | Gray-Code Pointers | Verify pointer encoding and synchronization | Pointer updates propagate through synchronization stages | \[Waveform](waveforms/03a_fifo_cdc.png) |
-
 | V09 | FIFO Full/Empty | Verify FIFO boundary behavior | Writes and reads are appropriately controlled | \[Waveform](waveforms/03b_fifo_stress.png) |
-
 | V10 | FIFO Stress | Verify operation under variable traffic | Data ordering and integrity maintained | \[Waveform](waveforms/03b_fifo_stress.png) |
-
 | V11 | Error Detection | Monitor verification failures | Error counters remain zero for passing tests | \[Waveform](waveforms/03b_fifo_stress.png) |
-
 | V12 | Horizontal Timing | Verify horizontal raster progression | Correct horizontal counter and HSYNC behavior | \[Waveform](waveforms/04c_horizontal_timing.png) |
-
 | V13 | Vertical Timing | Verify vertical raster progression | Correct vertical counter and VSYNC behavior | \[Waveform](waveforms/04a_display_timing.png) |
-
 | V14 | Active Video | Verify display enable intervals | Pixel output occurs during intended active regions | \[Waveform](waveforms/04a_display_timing.png) |
-
 | V15 | Stereo CDC Integration | Verify independent stereo input clocks | FIFO buffering and stereo pairing operate correctly | \[Waveform](waveforms/04b_stereo_cdc_integration.png) |
-
 | V16 | Underflow Monitoring | Verify underflow indication | Underflow is detected when expected | \[Waveform](waveforms/04b_stereo_cdc_integration.png) |
-
-
-
 ## 3. Testbench and Evidence Mapping
 
 
 
 | Project Directory | Verification Focus | Evidence |
-
 |---|---|---|
-
 | `synchronized_rgb888/` | Stereo synchronization and RGB888 processing | `01_stereo_rgb888.png` |
-
 | `v2_pingpongbuff_pipeline/` | Frame buffering and backpressure | `02_pingpong_buffer.png` |
-
 | `verification/` | FIFO stress verification | `03a_fifo_cdc.png`, `03b_fifo_stress.png` |
-
 | `v4_async_cdc_displaytiming/` | Asynchronous CDC and physical display timing | `04a_display_timing.png`, `04b_stereo_cdc_integration.png`, `04c_horizontal_timing.png` |
-
-
-
 ## 4. Verification Methodology
 
 
