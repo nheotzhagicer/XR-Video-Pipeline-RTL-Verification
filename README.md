@@ -111,6 +111,31 @@ using Icarus Verilog through GitHub Actions.
 
 The latest workflow status is displayed in the badge above.
 
+## V5 Advanced RTL Verification
+
+The v5 verification environment extends the v4 architecture with
+randomized testing, multi-frame verification, reset recovery,
+and FIFO backpressure testing.
+
+### Verification Results
+
+| Test | Verification Area | Local Result |
+|---|---|---|
+| v5.1 | Randomized stereo RGB888 verification | PASS |
+| v5.2 | Three-frame verification with preloaded FIFOs | PASS |
+| v5.3 | Reset recovery verification | PASS |
+| v5.4 | FIFO overflow and backpressure | PASS |
+| v5.5 | Integration-level FIFO backpressure | PASS |
+
+### Automated Regression
+
+All five v5 tests passed locally using Icarus Verilog.
+
+Run the complete regression from Windows PowerShell:
+
+```powershell
+.\v5_advanced_verification\run_v5_regression.ps1
+
 
 ## RTL Verification Waveforms
 
