@@ -74,7 +74,81 @@ Verification focuses on:
 | V14 | Active Video | Verify display enable intervals | Pixel output occurs during intended active regions | [View Waveform](waveforms/04a_display_timing.png) |
 | V15 | Stereo CDC Integration | Verify independent stereo input clocks | FIFO buffering and stereo pairing operate correctly | [View Waveform](waveforms/04b_stereo_cdc_integration.png) |
 | V16 | Underflow Monitoring | Verify underflow indication | Underflow is detected when expected | [View Waveform](waveforms/03b_fifo_stress.png) |
-## 3. Testbench and Evidence Mapping
+## 3. Verification Coverage Summary
+
+This table maps verification objectives to proposed testbench evidence.
+File existence does not establish that every objective has an automated check.
+
+| ID | Testbench | Verification Focus | File Status |
+|---|---|---|---|
+| V01 | `/tb/` |  | Not found |
+| synchronized_rgb888 | `/tb/` |  | Not found |
+| tb_xr_video_pipeline.sv | `/tb/` |  | Not found |
+| RGB888 pixel integrity | `/tb/` |  | Not found |
+| V02 | `/tb/` |  | Not found |
+| synchronized_rgb888 | `/tb/` |  | Not found |
+| tb_xr_video_pipeline.sv | `/tb/` |  | Not found |
+| Stereo synchronization | `/tb/` |  | Not found |
+| V03 | `/tb/` |  | Not found |
+| synchronized_rgb888 | `/tb/` |  | Not found |
+| tb_xr_video_pipeline.sv | `/tb/` |  | Not found |
+| Pipeline latency | `/tb/` |  | Not found |
+| V04 | `/tb/` |  | Not found |
+| v2_pingpongbuff_pipeline | `/tb/` |  | Not found |
+| tb_xr_video_pipeline.sv | `/tb/` |  | Not found |
+| Frame-buffer sequencing | `/tb/` |  | Not found |
+| V05 | `/tb/` |  | Not found |
+| v2_pingpongbuff_pipeline | `/tb/` |  | Not found |
+| tb_xr_video_pipeline.sv | `/tb/` |  | Not found |
+| Frame identification | `/tb/` |  | Not found |
+| V06 | `/tb/` |  | Not found |
+| v2_pingpongbuff_pipeline | `/tb/` |  | Not found |
+| tb_xr_video_pipeline.sv | `/tb/` |  | Not found |
+| Backpressure | `/tb/` |  | Not found |
+| V07 | `/tb/` |  | Not found |
+| v4_async_cdc_displaytiming | `/tb/` |  | Not found |
+| tb_xr_cdc_display.sv | `/tb/` |  | Not found |
+| Asynchronous FIFO | `/tb/` |  | Not found |
+| V08 | `/tb/` |  | Not found |
+| v4_async_cdc_displaytiming | `/tb/` |  | Not found |
+| tb_xr_cdc_display.sv | `/tb/` |  | Not found |
+| Gray-code pointers | `/tb/` |  | Not found |
+| V09 | `/tb/` |  | Not found |
+| verification | `/tb/` |  | Not found |
+| tb_fifo_stress.sv | `/tb/` |  | Not found |
+| FIFO full/empty | `/tb/` |  | Not found |
+| V10 | `/tb/` |  | Not found |
+| verification | `/tb/` |  | Not found |
+| tb_fifo_stress.sv | `/tb/` |  | Not found |
+| Randomized FIFO stress | `/tb/` |  | Not found |
+| V11 | `/tb/` |  | Not found |
+| verification | `/tb/` |  | Not found |
+| tb_fifo_stress.sv | `/tb/` |  | Not found |
+| Error detection | `/tb/` |  | Not found |
+| V12 | `/tb/` |  | Not found |
+| v4_async_cdc_displaytiming | `/tb/` |  | Not found |
+| tb_xr_cdc_display.sv | `/tb/` |  | Not found |
+| Horizontal timing | `/tb/` |  | Not found |
+| V13 | `/tb/` |  | Not found |
+| v4_async_cdc_displaytiming | `/tb/` |  | Not found |
+| tb_xr_cdc_display.sv | `/tb/` |  | Not found |
+| Vertical timing | `/tb/` |  | Not found |
+| V14 | `/tb/` |  | Not found |
+| v4_async_cdc_displaytiming | `/tb/` |  | Not found |
+| tb_xr_cdc_display.sv | `/tb/` |  | Not found |
+| Active video | `/tb/` |  | Not found |
+| V15 | `/tb/` |  | Not found |
+| v4_async_cdc_displaytiming | `/tb/` |  | Not found |
+| tb_xr_cdc_display.sv | `/tb/` |  | Not found |
+| Stereo CDC integration | `/tb/` |  | Not found |
+| V16 | `/tb/` |  | Not found |
+| verification | `/tb/` |  | Not found |
+| tb_fifo_stress.sv | `/tb/` |  | Not found |
+| Underflow monitoring | `/tb/` |  | Not found |
+
+Note: Functional coverage and assertion coverage have not been measured.
+
+## 4. Testbench and Evidence Mapping
 
 
 
@@ -84,7 +158,7 @@ Verification focuses on:
 | `v2_pingpongbuff_pipeline/` | Frame buffering and backpressure | `02_pingpong_buffer.png` |
 | `verification/` | FIFO stress verification | `03a_fifo_cdc.png`, `03b_fifo_stress.png` |
 | `v4_async_cdc_displaytiming/` | Asynchronous CDC and physical display timing | `04a_display_timing.png`, `04b_stereo_cdc_integration.png`, `04c_horizontal_timing.png` |
-## 4. Verification Methodology
+## 5. Verification Methodology
 
 
 
@@ -156,7 +230,7 @@ analysis, or hardware timing verification.
 
 
 
-## 5. Verification Results
+## 6. Verification Results
 
 
 
@@ -190,7 +264,7 @@ directed tests, assertions, or coverage analysis.
 
 
 
-## 6. Verification Evidence
+## 7. Verification Evidence
 
 
 
@@ -212,7 +286,7 @@ corresponding testbench checks and GitHub Actions logs.
 
 
 
-## 7. Future Verification Enhancements
+## 8. Future Verification Enhancements
 
 
 
