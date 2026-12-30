@@ -76,77 +76,28 @@ Verification focuses on:
 | V16 | Underflow Monitoring | Verify underflow indication | Underflow is detected when expected | [View Waveform](waveforms/03b_fifo_stress.png) |
 ## 3. Verification Coverage Summary
 
-This table maps verification objectives to proposed testbench evidence.
-File existence does not establish that every objective has an automated check.
+Proposed mappings between verification objectives and testbench files.
 
 | ID | Testbench | Verification Focus | File Status |
 |---|---|---|---|
-| V01 | `/tb/` |  | Not found |
-| synchronized_rgb888 | `/tb/` |  | Not found |
-| tb_xr_video_pipeline.sv | `/tb/` |  | Not found |
-| RGB888 pixel integrity | `/tb/` |  | Not found |
-| V02 | `/tb/` |  | Not found |
-| synchronized_rgb888 | `/tb/` |  | Not found |
-| tb_xr_video_pipeline.sv | `/tb/` |  | Not found |
-| Stereo synchronization | `/tb/` |  | Not found |
-| V03 | `/tb/` |  | Not found |
-| synchronized_rgb888 | `/tb/` |  | Not found |
-| tb_xr_video_pipeline.sv | `/tb/` |  | Not found |
-| Pipeline latency | `/tb/` |  | Not found |
-| V04 | `/tb/` |  | Not found |
-| v2_pingpongbuff_pipeline | `/tb/` |  | Not found |
-| tb_xr_video_pipeline.sv | `/tb/` |  | Not found |
-| Frame-buffer sequencing | `/tb/` |  | Not found |
-| V05 | `/tb/` |  | Not found |
-| v2_pingpongbuff_pipeline | `/tb/` |  | Not found |
-| tb_xr_video_pipeline.sv | `/tb/` |  | Not found |
-| Frame identification | `/tb/` |  | Not found |
-| V06 | `/tb/` |  | Not found |
-| v2_pingpongbuff_pipeline | `/tb/` |  | Not found |
-| tb_xr_video_pipeline.sv | `/tb/` |  | Not found |
-| Backpressure | `/tb/` |  | Not found |
-| V07 | `/tb/` |  | Not found |
-| v4_async_cdc_displaytiming | `/tb/` |  | Not found |
-| tb_xr_cdc_display.sv | `/tb/` |  | Not found |
-| Asynchronous FIFO | `/tb/` |  | Not found |
-| V08 | `/tb/` |  | Not found |
-| v4_async_cdc_displaytiming | `/tb/` |  | Not found |
-| tb_xr_cdc_display.sv | `/tb/` |  | Not found |
-| Gray-code pointers | `/tb/` |  | Not found |
-| V09 | `/tb/` |  | Not found |
-| verification | `/tb/` |  | Not found |
-| tb_fifo_stress.sv | `/tb/` |  | Not found |
-| FIFO full/empty | `/tb/` |  | Not found |
-| V10 | `/tb/` |  | Not found |
-| verification | `/tb/` |  | Not found |
-| tb_fifo_stress.sv | `/tb/` |  | Not found |
-| Randomized FIFO stress | `/tb/` |  | Not found |
-| V11 | `/tb/` |  | Not found |
-| verification | `/tb/` |  | Not found |
-| tb_fifo_stress.sv | `/tb/` |  | Not found |
-| Error detection | `/tb/` |  | Not found |
-| V12 | `/tb/` |  | Not found |
-| v4_async_cdc_displaytiming | `/tb/` |  | Not found |
-| tb_xr_cdc_display.sv | `/tb/` |  | Not found |
-| Horizontal timing | `/tb/` |  | Not found |
-| V13 | `/tb/` |  | Not found |
-| v4_async_cdc_displaytiming | `/tb/` |  | Not found |
-| tb_xr_cdc_display.sv | `/tb/` |  | Not found |
-| Vertical timing | `/tb/` |  | Not found |
-| V14 | `/tb/` |  | Not found |
-| v4_async_cdc_displaytiming | `/tb/` |  | Not found |
-| tb_xr_cdc_display.sv | `/tb/` |  | Not found |
-| Active video | `/tb/` |  | Not found |
-| V15 | `/tb/` |  | Not found |
-| v4_async_cdc_displaytiming | `/tb/` |  | Not found |
-| tb_xr_cdc_display.sv | `/tb/` |  | Not found |
-| Stereo CDC integration | `/tb/` |  | Not found |
-| V16 | `/tb/` |  | Not found |
-| verification | `/tb/` |  | Not found |
-| tb_fifo_stress.sv | `/tb/` |  | Not found |
-| Underflow monitoring | `/tb/` |  | Not found |
+| V01 | synchronized_rgb888/tb/tb_xr_video_pipeline.sv | RGB888 pixel integrity | Present |
+| V02 | synchronized_rgb888/tb/tb_xr_video_pipeline.sv | Stereo synchronization | Present |
+| V03 | synchronized_rgb888/tb/tb_xr_video_pipeline.sv | Pipeline latency | Present |
+| V04 | v2_pingpongbuff_pipeline/tb/tb_xr_video_pipeline.sv | Frame-buffer sequencing | Present |
+| V05 | v2_pingpongbuff_pipeline/tb/tb_xr_video_pipeline.sv | Frame identification | Present |
+| V06 | v2_pingpongbuff_pipeline/tb/tb_xr_video_pipeline.sv | Backpressure | Present |
+| V07 | v4_async_cdc_displaytiming/tb/tb_xr_cdc_display.sv | Asynchronous FIFO | Present |
+| V08 | v4_async_cdc_displaytiming/tb/tb_xr_cdc_display.sv | Gray-code pointers | Present |
+| V09 | verification/tb_fifo_stress.sv | FIFO full/empty | Present |
+| V10 | verification/tb_fifo_stress.sv | Randomized FIFO stress | Present |
+| V11 | verification/tb_fifo_stress.sv | Error detection | Present |
+| V12 | v4_async_cdc_displaytiming/tb/tb_xr_cdc_display.sv | Horizontal timing | Present |
+| V13 | v4_async_cdc_displaytiming/tb/tb_xr_cdc_display.sv | Vertical timing | Present |
+| V14 | v4_async_cdc_displaytiming/tb/tb_xr_cdc_display.sv | Active video | Present |
+| V15 | v4_async_cdc_displaytiming/tb/tb_xr_cdc_display.sv | Stereo CDC integration | Present |
+| V16 | verification/tb_fifo_stress.sv | Underflow monitoring | Present |
 
-Note: Functional coverage and assertion coverage have not been measured.
+File presence does not establish functional coverage.
 
 ## 4. Testbench and Evidence Mapping
 
