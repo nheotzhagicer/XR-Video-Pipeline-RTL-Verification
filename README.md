@@ -100,8 +100,9 @@ Verification includes:
 
 ### Verification Documentation
 
-- [RTL Verification Matrix](docs/VERIFICATION_MATRIX.md)
-- [Waveform Evidence](docs/waveforms/)
+- docs/VERIFICATION_MATRIX.md
+- docs/verification_plan.md
+- docs/verification_results.md
 
 ### Continuous Integration
 
